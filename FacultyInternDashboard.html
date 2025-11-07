@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+     <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Faculty Intern Dashboard</title>
+        <style>
+                          body{
+                color: whitesmoke;
+                margin: 0;
+                background-color: brown;
+                font-family: Arial, Helvetica, sans-serif;
+
+            }
+        
+            .navbar{
+                width: 90%;
+                max-width: 1200px;
+                background: red;
+                border-radius: 8px;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+                overflow: hidden;
+                display: flex;
+            }
+            .navbar h1{
+                width: 250px;
+                background: white;
+                color: brown;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+            }
+            .navbar ul{
+                margin-bottom: 20px;
+                font-size: 24px;
+                text-align: center;
+
+            }
+            .navbar a{
+                color: whitesmoke;
+                padding: 15px;
+                text-decoration: none;
+                border-radius: 4px;
+                transition: background 0.3s;
+                margin-bottom: 10px;
+
+            }
+            .sidebar a:hover{
+                background:brown;
+
+            }
+            .section{
+                font-size: 28px;
+                margin-bottom: 20px;
+            }
+            .section h2{
+                background: red;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+                flex: 1;
+                text-align: center;
+                transition: transform 0.3s, box-shadow 0.3s;
+            }
+            
+            .button{
+                background: red;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+                flex: 1;
+                text-align: center;
+                transition: transform 0.3s, box-shadow 0.3s;
+            }
+             
+            .button:hover{
+                background-color: red;
+            
+            }
+
+        </style>
+    </head>
+    <body>
+        <nav class="navbar">
+            <h1>Faculty Intern Dashboard</h1>
+            <ul>
+                <li><a href="Course List">Courses</a></li>
+                <li><a href="Sessions">Sessions</a></li>
+                <li><a href="Reports">Reports</a></li>
+            </ul>
+        </nav>
+        <section id="Course list"  class="section">
+            <h2>Courses List</h2>
+            <div class="">
+                <button>View course</button>
+            </div>
+        </section>
+        <section id="Sessions" class="section">
+            <h2>View Sessions</h2>
+            <div class="">
+                <p>Summary of all sessions </p>
+
+            </div>
+        </section>
+        <section id="Reports" class="section"></section>
+        <h2>Reports</h2>
+        <div class="">
+            <p>View reports</p>
+        </div>
+
+    </body>
+
+
+
+
+
+</html>
